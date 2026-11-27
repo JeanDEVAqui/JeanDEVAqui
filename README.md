@@ -66,11 +66,7 @@ Sou apaixonado por tecnologia e estou em busca de me tornar engenheiro de softwa
 **💻 Técnico de Informática** (2018 – 2020)  
 - Instalação, montagem e manutenção de computadores  
 
-**💻 Desenvolvedor Assistente** (2024 – atualmente)  
-- Desenvolvimento de sistemas web (Front-end e Back-end)  
-- HTML, CSS, Javascript, React, PHP, Python e Banco de Dados  
-
-**⚖ Assistente Jurídico – Escritório Cruz e Guerra** (2022 – atualmente)  
+**⚖ Assistente Jurídico** (2023 – atualmente)  
 - Revisão de documentos  
 - Consultoria de LGPD  
 - Elaboração de contratos de trabalho  
@@ -84,8 +80,8 @@ Sou apaixonado por tecnologia e estou em busca de me tornar engenheiro de softwa
 ---
 
 ## 🛠 Habilidades Técnicas
-- **Linguagens:** HTML, CSS, C#, Java, Python, JavaScript, React, Angular, .NET, PHP  
-- **Banco de Dados:** PostgreSQL, MongoDB, Firebird  
+- **Linguagens:** HTML, CSS, C#, Java, Python, JavaScript, React, .NET, PHP  
+- **Banco de Dados:** PostgreSQL, MongoDB
 - **Versionamento:** Git, GitHub  
 - **Sistemas Operacionais:** Linux, Windows Server  
 - **Cloud:** Noções de AWS  
