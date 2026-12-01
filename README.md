@@ -77,9 +77,10 @@ Me chamo Jean Gabriel, tenho 27 anos e sou natural de São Paulo. Concluí o ens
 • Utilização de sistemas eletrônicos, incluindo Malote Digital e PJe; apoio ao atendimento de usuários. 
 
 ---
-Projetos 
+**Projetos** 
 
-**Palavra** **do** **Dia**: projeto web interativa voltada ao aprendizado e à consulta de conteúdos da 
+**Palavra** **do** **Dia**: 
+Projeto web interativa voltada ao aprendizado e à consulta de conteúdos da 
 tradição católica, reunindo orações, jogos educativos e um sistema de pesquisa dinâmica de 
 informações
 ---
