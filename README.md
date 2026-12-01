@@ -3,7 +3,6 @@
 **`Desenvolvedor FullStack`**
 
 Me chamo Jean Gabriel, tenho 27 anos e sou natural de São Paulo. Concluí o ensino médio na ETEC, com o curso técnico em informática focado em desenvolvimento de sistemas. Atualmente, estou cursando Engenharia de Computação na UNIVESP.  
-Sou apaixonado por tecnologia e estou em busca de me tornar engenheiro de software.
 
 <a href="https://github.com/JeanDEVAqui?tab=repositories&sort=stargazers">
   <img 
@@ -56,25 +55,26 @@ Sou apaixonado por tecnologia e estou em busca de me tornar engenheiro de softwa
 - **Técnico em Informática (Programação)** – ETEC Prof. Alfredo de Barros Santos (2017)  
 - **Ensino Médio** – ETEC Prof. Alfredo de Barros Santos (2017)  
 - **Pós-Graduação - DESENVOLVIMENTO DE JOGOS DIGITAIS** – FEBMG (2026)
-- **Pós-Graduação - ARQUITETURA DE SOFWARE ** – FEBMG (2026)  
+- **Pós-Graduação - ARQUITETURA DE SOFWARE ** – FEBMG (2026)
+- **Pós-Graduação - ARQUITETURA E INFRAESTRUTURA DE T.I. ** – FEBMG (2026)  
 - **Direito** – UNISAL (2022)  
 
 ---
 
 ## 💼 Experiência Profissional
 
-**💻 Técnico de Informática** (2018 – 2020)  
-- Instalação, montagem e manutenção de computadores  
+**Articulador — Projeto Guaratinguetá no Mundo | Fev/2026 – Atual**
+• Prospecção e mobilização de crianças da rede pública municipal para participação em curso gratuito de inglês.
+• Organização, conferência e controle da documentação dos participantes; acompanhamento de frequência.
+• Apoio à organização e ao desenvolvimento das aulas, com comunicação com participantes.
 
-**⚖ Assistente Jurídico** (2023 – atualmente)  
-- Revisão de documentos  
-- Consultoria de LGPD  
-- Elaboração de contratos de trabalho  
+**Assistente Jurídico | 2022 – Atual**
+• Elaboração, organização e conferência de documentos; atualização de cadastros e controle de informações.
+• Apoio na elaboração de contratos e documentos administrativos; atendimento ao público e organização de arquivos físicos e digitais.
 
-**📜 Estágio em Direito – Vara do Trabalho Guaratinguetá** (2020 – 2022)  
-- Atendimento presencial e online  
-- Protocolo no PJE  
-- Organização de processos físicos e digitais  
+**Estagiário — Vara do Trabalho de Guaratinguetá | Nov/2020 – Dez/2022**
+• Apoio às rotinas administrativas e processuais; organização e movimentação de documentos e processos.
+• Utilização de sistemas eletrônicos, incluindo Malote Digital e PJe; apoio ao atendimento de usuários. 
 
 
 ---
@@ -88,7 +88,7 @@ Sou apaixonado por tecnologia e estou em busca de me tornar engenheiro de softwa
 - **Segurança:** Criptografia, redes, LGPD  
 - **UX/UI Design**  
 - **Metodologias Ágeis:** Scrum, Kanban  
-- **Idiomas:** Inglês e Espanhol  
+- **Idiomas:** Inglês Espanhol e Japonês 
 
 ---
 
